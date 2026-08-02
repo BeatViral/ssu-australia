@@ -64,3 +64,9 @@ header::after { content: ''; position: absolute; inset: auto 5% 0; height: 1px; 
 .dark::before { content: ''; display: block; position: absolute; width: 440px; height: 440px; right: -160px; bottom: -270px; border-radius: 50%; background: radial-gradient(circle, rgba(39,160,137,.28), transparent 68%); pointer-events: none; }
 .dark { position: relative; overflow: hidden; }
 .dark > * { position: relative; z-index: 1; }
+
+/* Six audiences read more naturally as a complete three-by-two grid. */
+.audience-grid { grid-template-columns: repeat(3, 1fr); }
+.audience-grid article:last-child { grid-column: auto; }
+@media (max-width: 850px) { .audience-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 620px) { .audience-grid { grid-template-columns: 1fr; } }

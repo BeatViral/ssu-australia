@@ -1,3 +1,7 @@
 User-agent: *
 Allow: /
+
+# Explicitly allow OpenAI's public search crawler to discover the site.
+User-agent: OAI-SearchBot
+Allow: /
 Sitemap: https://ssuaustralia.com/sitemap.xml

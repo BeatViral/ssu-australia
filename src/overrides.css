@@ -1,0 +1,4 @@
+/* Keep the five SDM capability cards balanced across the desktop layout. */
+@media (min-width: 851px) {
+  .dark .value-grid { grid-template-columns: repeat(5, 1fr); }
+}

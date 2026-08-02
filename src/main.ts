@@ -1,4 +1,5 @@
 import './styles.css';
+import './overrides.css';
 import { siteConfig as c } from './site-config';
 
 const logo = `<span class="logo"><b>SSU</b><small>AUSTRALIA</small></span>`;

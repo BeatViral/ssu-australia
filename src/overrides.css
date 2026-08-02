@@ -66,7 +66,7 @@ header::after { content: ''; position: absolute; inset: auto 5% 0; height: 1px; 
 .dark > * { position: relative; z-index: 1; }
 
 /* Six audiences read more naturally as a complete three-by-two grid. */
-.audience-grid { grid-template-columns: repeat(3, 1fr); }
-.audience-grid article:last-child { grid-column: auto; }
-@media (max-width: 850px) { .audience-grid { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 620px) { .audience-grid { grid-template-columns: 1fr; } }
+.audience-grid.audience-grid { grid-template-columns: repeat(3, 1fr) !important; }
+.audience-grid.audience-grid article:last-child { grid-column: auto !important; }
+@media (max-width: 850px) { .audience-grid.audience-grid { grid-template-columns: repeat(2, 1fr) !important; } }
+@media (max-width: 620px) { .audience-grid.audience-grid { grid-template-columns: 1fr !important; } }
